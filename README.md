@@ -14,8 +14,8 @@ Front-end que consume esta API: [PEGA AQUÍ EL ENLACE DEL REPO DEL FRONT-END]
 
 1. Clona el repositorio e ingresa a la carpeta:
    ```bash
-   git clone [URL DE ESTE REPOSITORIO]
-   cd [NOMBRE DE LA CARPETA]
+   git clone https://github.com/asonleonardo-max/API-back-end-.git
+   cd API-back-end-
    ```
 
 2. Instala las dependencias:
