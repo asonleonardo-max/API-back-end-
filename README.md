@@ -158,4 +158,4 @@ Importa el archivo `postman/coleccion-api.json` en Postman. Primero haz login pa
 
 ## Autor
 
-[Anderson Leonardo Sarmiento Perez]
+Anderson Leonardo Sarmiento Perez
